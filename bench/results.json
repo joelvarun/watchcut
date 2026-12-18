@@ -1,0 +1,367 @@
+{
+  "trees": [
+    {
+      "name": "Aircraft-Atlas",
+      "path": "D:\\Aircraft-Atlas",
+      "kind": "vite / React",
+      "ignore": [
+        "node_modules/",
+        ".git/",
+        "dist/",
+        "build/",
+        ".next/",
+        ".expo/",
+        ".metro-cache/",
+        "coverage/",
+        "**/*.log"
+      ],
+      "dirs": 920,
+      "files": 11529,
+      "wanted_files": 130,
+      "scan_seconds": 0.355,
+      "plans": {
+        "recursive root": {
+          "label": "recursive root",
+          "handles": 1,
+          "exposed": 12294,
+          "recursive_watches": 1,
+          "coverage": "179/179"
+        },
+        "per directory": {
+          "label": "per directory",
+          "handles": 25,
+          "exposed": 3,
+          "recursive_watches": 0,
+          "coverage": "179/179"
+        },
+        "watchcut optimum": {
+          "label": "watchcut optimum",
+          "handles": 12,
+          "exposed": 3,
+          "recursive_watches": 11,
+          "coverage": "179/179"
+        }
+      },
+      "hull": [
+        {
+          "handles": 1,
+          "exposed": 12294
+        },
+        {
+          "handles": 12,
+          "exposed": 3
+        },
+        {
+          "handles": 16,
+          "exposed": 3
+        }
+      ],
+      "hull_seconds": 0.011,
+      "hull_matches_exact_pareto": true
+    },
+    {
+      "name": "antigravity-app1",
+      "path": "D:\\antigravity\\app1",
+      "kind": "Next.js",
+      "ignore": [
+        "node_modules/",
+        ".git/",
+        "dist/",
+        "build/",
+        ".next/",
+        ".expo/",
+        ".metro-cache/",
+        "coverage/",
+        "**/*.log"
+      ],
+      "dirs": 2101,
+      "files": 24312,
+      "wanted_files": 32,
+      "scan_seconds": 0.81,
+      "plans": {
+        "recursive root": {
+          "label": "recursive root",
+          "handles": 1,
+          "exposed": 26370,
+          "recursive_watches": 1,
+          "coverage": "53/53"
+        },
+        "per directory": {
+          "label": "per directory",
+          "handles": 11,
+          "exposed": 2,
+          "recursive_watches": 0,
+          "coverage": "53/53"
+        },
+        "watchcut optimum": {
+          "label": "watchcut optimum",
+          "handles": 3,
+          "exposed": 2,
+          "recursive_watches": 2,
+          "coverage": "53/53"
+        }
+      },
+      "hull": [
+        {
+          "handles": 1,
+          "exposed": 26370
+        },
+        {
+          "handles": 3,
+          "exposed": 2
+        }
+      ],
+      "hull_seconds": 0.009,
+      "hull_matches_exact_pareto": null
+    },
+    {
+      "name": "halo-veylite",
+      "path": "D:\\brake new\\halo-veylite\\frontend",
+      "kind": "Expo / React Native",
+      "ignore": [
+        "node_modules/",
+        ".git/",
+        "dist/",
+        "build/",
+        ".next/",
+        ".expo/",
+        ".metro-cache/",
+        "coverage/",
+        "**/*.log"
+      ],
+      "dirs": 9420,
+      "files": 69098,
+      "wanted_files": 190,
+      "scan_seconds": 3.12,
+      "plans": {
+        "recursive root": {
+          "label": "recursive root",
+          "handles": 1,
+          "exposed": 78266,
+          "recursive_watches": 1,
+          "coverage": "313/313"
+        },
+        "per directory": {
+          "label": "per directory",
+          "handles": 62,
+          "exposed": 3,
+          "recursive_watches": 0,
+          "coverage": "313/313"
+        },
+        "watchcut optimum": {
+          "label": "watchcut optimum",
+          "handles": 9,
+          "exposed": 3,
+          "recursive_watches": 8,
+          "coverage": "313/313"
+        }
+      },
+      "hull": [
+        {
+          "handles": 1,
+          "exposed": 78266
+        },
+        {
+          "handles": 9,
+          "exposed": 3
+        }
+      ],
+      "hull_seconds": 0.051,
+      "hull_matches_exact_pareto": null
+    },
+    {
+      "name": "sizepin",
+      "path": "D:\\github_auto\\sizepin",
+      "kind": "Python / venv",
+      "ignore": [
+        "__pycache__/",
+        ".git/",
+        ".hg/",
+        ".svn/",
+        ".tox/",
+        ".venv/",
+        "venv/",
+        "site-packages/",
+        ".idea/",
+        "node_modules/",
+        ".mypy_cache/",
+        ".pytest_cache/",
+        ".hypothesis/",
+        "**/*.pyc",
+        "**/*.pyo",
+        "**/*.pyd",
+        "**/.DS_Store",
+        "**/*.egg-info"
+      ],
+      "dirs": 8682,
+      "files": 60160,
+      "wanted_files": 2318,
+      "scan_seconds": 4.693,
+      "plans": {
+        "recursive root": {
+          "label": "recursive root",
+          "handles": 1,
+          "exposed": 66335,
+          "recursive_watches": 1,
+          "coverage": "2695/2695"
+        },
+        "per directory": {
+          "label": "per directory",
+          "handles": 189,
+          "exposed": 40,
+          "recursive_watches": 0,
+          "coverage": "2695/2695"
+        },
+        "watchcut optimum": {
+          "label": "watchcut optimum",
+          "handles": 144,
+          "exposed": 40,
+          "recursive_watches": 58,
+          "coverage": "2695/2695"
+        }
+      },
+      "hull": [
+        {
+          "handles": 1,
+          "exposed": 66335
+        },
+        {
+          "handles": 43,
+          "exposed": 33140
+        },
+        {
+          "handles": 47,
+          "exposed": 31361
+        },
+        {
+          "handles": 106,
+          "exposed": 8707
+        },
+        {
+          "handles": 115,
+          "exposed": 5490
+        },
+        {
+          "handles": 117,
+          "exposed": 4844
+        },
+        {
+          "handles": 144,
+          "exposed": 40
+        },
+        {
+          "handles": 147,
+          "exposed": 40
+        }
+      ],
+      "hull_seconds": 0.389,
+      "hull_matches_exact_pareto": null
+    },
+    {
+      "name": "claude-home",
+      "path": "C:\\Users\\JO\\.claude",
+      "kind": "agent config tree",
+      "ignore": [
+        "__pycache__/",
+        ".git/",
+        ".hg/",
+        ".svn/",
+        ".tox/",
+        ".venv/",
+        "venv/",
+        "site-packages/",
+        ".idea/",
+        "node_modules/",
+        ".mypy_cache/",
+        ".pytest_cache/",
+        ".hypothesis/",
+        "**/*.pyc",
+        "**/*.pyo",
+        "**/*.pyd",
+        "**/.DS_Store",
+        "**/*.egg-info",
+        "**/*.jsonl",
+        "**/*.log"
+      ],
+      "dirs": 4179,
+      "files": 17764,
+      "wanted_files": 9981,
+      "scan_seconds": 3.2,
+      "plans": {
+        "recursive root": {
+          "label": "recursive root",
+          "handles": 1,
+          "exposed": 8667,
+          "recursive_watches": 1,
+          "coverage": "16570/16570"
+        },
+        "per directory": {
+          "label": "per directory",
+          "handles": 3295,
+          "exposed": 134,
+          "recursive_watches": 0,
+          "coverage": "16570/16570"
+        },
+        "watchcut optimum": {
+          "label": "watchcut optimum",
+          "handles": 117,
+          "exposed": 134,
+          "recursive_watches": 109,
+          "coverage": "16570/16570"
+        }
+      },
+      "hull": [
+        {
+          "handles": 1,
+          "exposed": 8667
+        },
+        {
+          "handles": 71,
+          "exposed": 178
+        },
+        {
+          "handles": 117,
+          "exposed": 134
+        },
+        {
+          "handles": 119,
+          "exposed": 134
+        }
+      ],
+      "hull_seconds": 0.042,
+      "hull_matches_exact_pareto": null
+    }
+  ],
+  "live": {
+    "tree": "Aircraft-Atlas",
+    "clone_dirs": 920,
+    "touched_files": 920,
+    "buffer_bytes": 65536,
+    "per_plan": {
+      "recursive root": {
+        "handles": 1,
+        "open_failures": 0,
+        "delivered": 1840,
+        "wanted": 50,
+        "wasted": 1790,
+        "overflows": 0
+      },
+      "per directory": {
+        "handles": 25,
+        "open_failures": 0,
+        "delivered": 50,
+        "wanted": 50,
+        "wasted": 0,
+        "overflows": 0
+      },
+      "watchcut optimum": {
+        "handles": 12,
+        "open_failures": 0,
+        "delivered": 50,
+        "wanted": 50,
+        "wasted": 0,
+        "overflows": 0
+      }
+    }
+  }
+}
